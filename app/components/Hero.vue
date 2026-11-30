@@ -16,7 +16,7 @@
 <style scoped>
 .hero {
   height: 100vh;
-  background-image: url('/images/hero-bg.jpg');
+  background-image: url('/images/bg-hero.jpg');
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
