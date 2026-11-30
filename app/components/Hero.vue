@@ -17,8 +17,8 @@
 .hero {
   height: 95vh;
   background-image: url('/images/bg-oryginal.jpg');
-  /* background-size: 130%;           zbliżenie — większa wartość = bliżej */
-  background-position: center 30%; /* lekko do góry, żeby było bliżej jak na oryginale */
+  background-size: cover;          /* wypełnia cały hero, bez pasów */
+  background-position: center;
   background-attachment: fixed;
   background-repeat: no-repeat;
   display: flex;
@@ -35,7 +35,7 @@
   inset: 0;
   background: linear-gradient(
     to bottom,
-    rgba(15, 28, 24, 0.25) 0%,    /* jaśniejsza nakładka */
+    rgba(15, 28, 24, 0.25) 0%,
     rgba(15, 28, 24, 0.35) 60%,
     rgba(15, 28, 24, 0.55) 85%,
     #0f1c18 100%
@@ -72,14 +72,7 @@
   z-index: 2;
 }
 
-/* MOBILE */
-
 @media (max-width: 700px) {
-  .hero {
-    background-size: 160%;
-    background-position: center 25%;
-  }
-
   .hero-content h1 {
     font-size: 6rem;
     line-height: 0.95;
@@ -94,8 +87,6 @@
     height: 100px;
   }
 }
-
-/* SMALL MOBILE */
 
 @media (max-width: 380px) {
   .hero-content {
