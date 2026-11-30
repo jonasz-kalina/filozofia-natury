@@ -3,7 +3,7 @@
     <div class="hero-overlay"></div>
 
     <div class="hero-content">
-      <h1>Filozofia Natury</h1>
+      <h1>Filozofia Naturyy</h1>
       <p>Teraz nadszedł Twój czas...</p>
     </div>
 
