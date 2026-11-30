@@ -3,7 +3,7 @@
     <div class="hero-overlay"></div>
 
     <div class="hero-content">
-      <h1>Filozofia Naturyy</h1>
+      <h1>Sylvan</h1>
       <p>Teraz nadszedł Twój czas...</p>
     </div>
 
@@ -15,7 +15,7 @@
 
 <style scoped>
 .hero {
-  height: 100vh;
+  height: 95vh;
   background-image: url('/images/bg.jpg');
   background-size: cover;
   background-position: center;
@@ -29,23 +29,9 @@
   overflow: hidden;
 }
 
-/* .hero-overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    to bottom,
-    rgba(0, 0, 0, 0.35) 0%,
-    rgba(0, 0, 0, 0.35) 60%,
-    rgba(15, 28, 24, 0.6) 85%,
-    #0f1c18 100%
-  );
-  z-index: 1;
-} */
-
 .hero-overlay {
   position: absolute;
   inset: 0;
-
   background: linear-gradient(
     to bottom,
     rgba(15, 28, 24, 0.45) 0%,
@@ -53,9 +39,8 @@
     rgba(15, 28, 24, 0.75) 85%,
     #0f1c18 100%
   );
-
   z-index: 1;
-}                   
+}
 
 .hero-content {
   position: relative;
@@ -64,9 +49,11 @@
 }
 
 .hero-content h1 {
-  font-size: 9rem;
+  font-family: 'ivypresto-display', serif;
+  font-size: 200px;   /* lub 150px / 160px */
   font-weight: 400;
   margin: 0;
+  line-height: 1;
 }
 
 .hero-content p {
