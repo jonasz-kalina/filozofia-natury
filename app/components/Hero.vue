@@ -16,10 +16,11 @@
 <style scoped>
 .hero {
   height: 95vh;
-  background-image: url('/images/bg.jpg');
-  background-size: cover;
-  background-position: center;
+  background-image: url('/images/bg-oryginal.jpg');
+  /* background-size: 130%;           zbliżenie — większa wartość = bliżej */
+  background-position: center 30%; /* lekko do góry, żeby było bliżej jak na oryginale */
   background-attachment: fixed;
+  background-repeat: no-repeat;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -34,9 +35,9 @@
   inset: 0;
   background: linear-gradient(
     to bottom,
-    rgba(15, 28, 24, 0.45) 0%,
-    rgba(15, 28, 24, 0.55) 60%,
-    rgba(15, 28, 24, 0.75) 85%,
+    rgba(15, 28, 24, 0.25) 0%,    /* jaśniejsza nakładka */
+    rgba(15, 28, 24, 0.35) 60%,
+    rgba(15, 28, 24, 0.55) 85%,
     #0f1c18 100%
   );
   z-index: 1;
@@ -50,7 +51,7 @@
 
 .hero-content h1 {
   font-family: 'ivypresto-display', serif;
-  font-size: 200px;   /* lub 150px / 160px */
+  font-size: 200px;
   font-weight: 400;
   margin: 0;
   line-height: 1;
@@ -74,6 +75,11 @@
 /* MOBILE */
 
 @media (max-width: 700px) {
+  .hero {
+    background-size: 160%;
+    background-position: center 25%;
+  }
+
   .hero-content h1 {
     font-size: 6rem;
     line-height: 0.95;
