@@ -29,7 +29,7 @@
   overflow: hidden;
 }
 
-.hero-overlay {
+/* .hero-overlay {
   position: absolute;
   inset: 0;
   background: linear-gradient(
@@ -40,7 +40,22 @@
     #0f1c18 100%
   );
   z-index: 1;
-}
+} */
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(15, 28, 24, 0.45) 0%,
+    rgba(15, 28, 24, 0.55) 60%,
+    rgba(15, 28, 24, 0.75) 85%,
+    #0f1c18 100%
+  );
+
+  z-index: 1;
+}                   
 
 .hero-content {
   position: relative;
