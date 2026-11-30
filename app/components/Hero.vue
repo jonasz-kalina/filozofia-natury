@@ -1,12 +1,14 @@
 <template>
   <section class="hero">
     <div class="hero-overlay"></div>
+
     <div class="hero-content">
       <h1>Filozofia Natury</h1>
       <p>Teraz nadszedł Twój czas...</p>
     </div>
+
     <svg class="skew" viewBox="0 0 1440 100" preserveAspectRatio="none">
-      <path d="M0,0 L480,100 L1440,0 L1440,100 L0,100 Z" fill="#dde4d7"/>
+      <path d="M0,0 L370,100 L1440,0 L1440,100 L0,100 Z" fill="#dde4d7"/>
     </svg>
   </section>
 </template>
