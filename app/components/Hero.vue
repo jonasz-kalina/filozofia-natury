@@ -8,7 +8,7 @@
     </div>
 
     <svg class="skew" viewBox="0 0 1440 100" preserveAspectRatio="none">
-      <path d="M0,0 L370,100 L1440,0 L1440,100 L0,100 Z" fill="#dde4d7"/>
+      <path d="M0,35 L370,100 L1440,35 L1440,100 L0,100 Z" fill="#dde4d7"/>
     </svg>
   </section>
 </template>
@@ -17,7 +17,7 @@
 .hero {
   height: 95vh;
   background-image: url('/images/bg-oryginal.jpg');
-  background-size: cover;          /* wypełnia cały hero, bez pasów */
+  background-size: cover;
   background-position: center;
   background-attachment: fixed;
   background-repeat: no-repeat;
