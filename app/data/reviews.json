@@ -78,5 +78,37 @@
       "To doświadczenie zostaje z człowiekiem na długo po powrocie do domu.",
       "Dziękuję za te chwile."
     ]
+  },
+  {
+    "index": 6,
+    "slug": "powrot-do-siebie",
+    "author": "Joanna P.",
+    "date": "02.06.2025",
+    "title": "Powrót do siebie",
+    "rating": 5,
+    "image": "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "excerpt": "Po latach ciągłego pośpiechu wreszcie pozwoliłam sobie na prawdziwy odpoczynek. Las zrobił resztę...",
+    "content": [
+      "Po latach ciągłego pośpiechu wreszcie pozwoliłam sobie na prawdziwy odpoczynek.",
+      "Las zrobił resztę. Nie musiałam nic udowadniać, nic planować — po prostu być.",
+      "Wróciłam spokojniejsza i bardziej obecna w swoim życiu.",
+      "Gorąco polecam każdej kobiecie, która czuje, że potrzebuje chwili tylko dla siebie."
+    ]
+  },
+  {
+    "index": 7,
+    "slug": "spokoj-ktorego-szukalam",
+    "author": "Monika S.",
+    "date": "18.05.2025",
+    "title": "Spokój, którego szukałam",
+    "rating": 4.5,
+    "image": "https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "excerpt": "Szukałam miejsca, gdzie mogę zwolnić i odetchnąć. Znalazłam je między drzewami...",
+    "content": [
+      "Szukałam miejsca, gdzie mogę zwolnić i odetchnąć. Znalazłam je między drzewami.",
+      "Każdy spacer był inny, a jednocześnie dawał to samo poczucie bezpieczeństwa i spokoju.",
+      "Prowadząca stworzyła atmosferę, w której łatwo było się otworzyć i po prostu być.",
+      "Na pewno wrócę — tym razem na dłużej."
+    ]
   }
 ]

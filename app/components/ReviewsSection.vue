@@ -242,6 +242,7 @@ onUnmounted(() => {
   overflow: hidden;
   display: -webkit-box;
   -webkit-line-clamp: 2;
+  line-clamp: 2;
   -webkit-box-orient: vertical;
   transition: color 0.25s ease;
 }
@@ -258,6 +259,7 @@ onUnmounted(() => {
   overflow: hidden;
   display: -webkit-box;
   -webkit-line-clamp: 5;
+  line-clamp: 5;
   -webkit-box-orient: vertical;
   transition: color 0.25s ease;
 }
@@ -382,6 +384,9 @@ onUnmounted(() => {
   .review-card { width: 300px; height: 480px; }
   .reviews-header { padding: 0 20px 30px; }
   .reviews-header h2 { font-size: 2.4rem; }
-  .excerpt { -webkit-line-clamp: 4; }
+  .excerpt { 
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
+  }
 }
 </style>
