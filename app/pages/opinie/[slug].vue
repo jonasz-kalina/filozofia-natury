@@ -7,8 +7,11 @@
         </div>
 
         <div class="meta">
-          <span class="date">{{ review.date }}</span>
-          <span class="author">{{ review.author }}</span>
+          <div class="meta-left">
+            <span class="date">{{ review.date }}</span>
+            <span class="author">{{ review.author }}</span>
+          </div>
+          <NuxtLink to="/#reviews" class="back">← Wróć</NuxtLink>
         </div>
 
         <h1>{{ review.title }}</h1>
@@ -30,8 +33,6 @@
           </p>
         </div>
       </div>
-
-      <NuxtLink to="/#reviews" class="back">← Wróć do opinii</NuxtLink>
     </div>
   </section>
 
@@ -65,12 +66,11 @@ const review = reviewsData.find(r => r.slug === route.params.slug)
 }
 
 .back {
-  display: inline-block;
   color: #e85a2a;
   text-decoration: none;
-  margin-top: 40px;
-  font-size: 0.95rem;
+  font-size: 0.85rem;
   font-weight: 500;
+  white-space: nowrap;
 }
 
 .back:hover {
@@ -95,15 +95,22 @@ const review = reviewsData.find(r => r.slug === route.params.slug)
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 25%;
 }
 
 .meta {
   display: flex;
+  justify-content: space-between;
+  align-items: center;
   gap: 16px;
   font-size: 0.85rem;
   color: #7a9a8a;
   margin: 28px 40px 16px;
+}
+
+.meta-left {
+  display: flex;
+  gap: 16px;
 }
 
 h1 {
@@ -167,6 +174,10 @@ h1 {
     height: 280px;
   }
 
+  .review-image img {
+    object-position: center 20%;
+  }
+
   .meta {
     margin: 20px 24px 12px;
   }
@@ -182,10 +193,6 @@ h1 {
 
   .content {
     padding: 0 24px;
-  }
-
-  .back {
-    margin-top: 28px;
   }
 }
 </style>
