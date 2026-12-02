@@ -81,7 +81,8 @@ function onScroll() {
   const scrollRange = section.value.offsetHeight - window.innerHeight
   if (rect.top <= 0 && Math.abs(rect.top) < scrollRange) {
     const progress = Math.abs(rect.top) / scrollRange
-    const maxOffset = (reviews.length * (cardWidth + gap)) - window.innerWidth + 100
+    const trackWidth = reviews.length * (cardWidth + gap)
+    const maxOffset = trackWidth - window.innerWidth + 220
     offset.value = -Math.min(progress * maxOffset, maxOffset)
     progressPercent.value = progress * 100
     currentIndex.value = Math.min(Math.ceil(progress * reviews.length) || 1, reviews.length)
