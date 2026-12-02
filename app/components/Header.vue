@@ -1,5 +1,5 @@
 <template>
-  <header class="header" :class="{ scrolled: isScrolled }">
+  <header class="header" :class="{ scrolled: isScrolled, hidden: isHidden }">
     <nav class="nav">
       <div class="nav-left">
         <NuxtLink to="/">Home</NuxtLink>
@@ -51,13 +51,27 @@ import { ref, onMounted, onUnmounted } from 'vue'
 
 const menuOpen = ref(false)
 const isScrolled = ref(false)
+const isHidden = ref(false)
+
+let lastScrollY = 0
 
 const handleScroll = () => {
-  isScrolled.value = window.scrollY > 60
+  const currentScrollY = window.scrollY
+
+  isScrolled.value = currentScrollY > 60
+
+  // chowa się przy scrollu w dół, pokazuje przy scrollu w górę
+  if (currentScrollY > lastScrollY && currentScrollY > 80) {
+    isHidden.value = true
+  } else {
+    isHidden.value = false
+  }
+
+  lastScrollY = currentScrollY
 }
 
 onMounted(() => {
-  window.addEventListener('scroll', handleScroll)
+  window.addEventListener('scroll', handleScroll, { passive: true })
 })
 
 onUnmounted(() => {
@@ -74,12 +88,16 @@ onUnmounted(() => {
   z-index: 100;
   padding: 20px 40px;
   background: transparent;
-  transition: background 0.3s ease, box-shadow 0.3s ease;
+  transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
 }
 
 .header.scrolled {
   background: #1d382e;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+}
+
+.header.hidden {
+  transform: translateY(-100%);
 }
 
 .nav {
