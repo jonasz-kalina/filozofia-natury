@@ -4,7 +4,12 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
 
   app: {
-    baseURL: '/filozofia-natury/'
+    baseURL: '/filozofia-natury/',
+    head: {
+      meta: [
+        { name: 'robots', content: 'noindex, nofollow' }
+      ]
+    }
   },
 
   devtools: {
