@@ -3,8 +3,8 @@
     <div class="hero-overlay"></div>
 
     <div class="hero-content">
-      <h1>Sylvan</h1>
-      <p>Teraz nadszedł Twój czas...</p>
+      <h1>Natura</h1>
+      <p>Teraz nadszedł Twój czas na zmiany</p>
     </div>
 
     <svg class="skew" viewBox="0 0 1440 100" preserveAspectRatio="none">
@@ -58,9 +58,13 @@
 }
 
 .hero-content p {
-  font-size: 1.2rem;
-  margin-top: 10px;
-  opacity: 0.8;
+  font-size: 1.15rem;
+  margin-top: -14px;
+  opacity: 0.85;
+  text-align: right;
+  padding-right: 8px;
+  font-weight: 200;
+  letter-spacing: 1.2px;
 }
 
 .skew {
@@ -80,7 +84,9 @@
 
   .hero-content p {
     font-size: 1rem;
-    margin-top: 20px;
+    margin-top: -6px;
+    letter-spacing: 0.8px;
+    font-weight: 200;
   }
 
   .skew {
@@ -100,7 +106,9 @@
 
   .hero-content p {
     font-size: 0.95rem;
-    margin-top: 16px;
+    margin-top: -4px;
+    letter-spacing: 0.6px;
+    font-weight: 200;
   }
 
   .skew {

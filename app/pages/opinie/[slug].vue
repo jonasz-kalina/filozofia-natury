@@ -1,9 +1,11 @@
 <template>
   <section class="review-detail" v-if="review">
     <div class="container">
-      <NuxtLink to="/#reviews" class="back">← Wróć</NuxtLink>
-
       <div class="review-card">
+        <div class="review-image">
+          <img :src="review.image" :alt="review.author" />
+        </div>
+
         <div class="meta">
           <span class="date">{{ review.date }}</span>
           <span class="author">{{ review.author }}</span>
@@ -28,13 +30,15 @@
           </p>
         </div>
       </div>
+
+      <NuxtLink to="/#reviews" class="back">← Wróć do opinii</NuxtLink>
     </div>
   </section>
 
   <section v-else class="review-detail">
     <div class="container">
       <p>Nie znaleziono opinii.</p>
-      <NuxtLink to="/#reviews" class="back">← Wróć</NuxtLink>
+      <NuxtLink to="/#reviews" class="back">← Wróć do opinii</NuxtLink>
     </div>
   </section>
 </template>
@@ -62,21 +66,36 @@ const review = reviewsData.find(r => r.slug === route.params.slug)
 
 .back {
   display: inline-block;
-  color: #7a9a8a;
+  color: #e85a2a;
   text-decoration: none;
-  margin-bottom: 32px;
-  font-size: 0.9rem;
+  margin-top: 40px;
+  font-size: 0.95rem;
+  font-weight: 500;
 }
 
 .back:hover {
-  color: #e85a2a;
+  color: #ff7a4a;
 }
 
 .review-card {
   background: #243530;
   border: 1px solid #3a4a42;
   border-radius: 22px;
-  padding: 48px 40px;
+  padding: 0 0 48px;
+  overflow: hidden;
+}
+
+.review-image {
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+}
+
+.review-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
 }
 
 .meta {
@@ -84,13 +103,13 @@ const review = reviewsData.find(r => r.slug === route.params.slug)
   gap: 16px;
   font-size: 0.85rem;
   color: #7a9a8a;
-  margin-bottom: 16px;
+  margin: 28px 40px 16px;
 }
 
 h1 {
   font-size: 2.6rem;
   font-weight: 500;
-  margin: 0 0 20px;
+  margin: 0 40px 20px;
   line-height: 1.15;
   color: #f0f5f2;
 }
@@ -99,7 +118,7 @@ h1 {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-bottom: 32px;
+  margin: 0 40px 32px;
 }
 
 .stars {
@@ -124,6 +143,10 @@ h1 {
   color: #8aab9a;
 }
 
+.content {
+  padding: 0 40px;
+}
+
 .content p {
   font-size: 1.05rem;
   line-height: 1.7;
@@ -137,11 +160,32 @@ h1 {
 
 @media (max-width: 700px) {
   .review-card {
-    padding: 32px 24px;
+    padding: 0 0 32px;
+  }
+
+  .review-image {
+    height: 280px;
+  }
+
+  .meta {
+    margin: 20px 24px 12px;
   }
 
   h1 {
     font-size: 2rem;
+    margin: 0 24px 16px;
+  }
+
+  .stars-wrap {
+    margin: 0 24px 24px;
+  }
+
+  .content {
+    padding: 0 24px;
+  }
+
+  .back {
+    margin-top: 28px;
   }
 }
 </style>

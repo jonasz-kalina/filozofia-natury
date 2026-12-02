@@ -11,7 +11,7 @@
 
       <div class="nav-center">
         <NuxtLink to="/" class="logo">
-          Filozofia Natury
+          Natura
         </NuxtLink>
       </div>
 
