@@ -1,5 +1,5 @@
 <template>
-  <header class="header">
+  <header class="header" :class="{ scrolled: isScrolled }">
     <nav class="nav">
       <div class="nav-left">
         <NuxtLink to="/">Home</NuxtLink>
@@ -47,20 +47,39 @@
 </template>
 
 <script setup>
-import { ref } from 'vue'
+import { ref, onMounted, onUnmounted } from 'vue'
 
 const menuOpen = ref(false)
+const isScrolled = ref(false)
+
+const handleScroll = () => {
+  isScrolled.value = window.scrollY > 60
+}
+
+onMounted(() => {
+  window.addEventListener('scroll', handleScroll)
+})
+
+onUnmounted(() => {
+  window.removeEventListener('scroll', handleScroll)
+})
 </script>
 
 <style scoped>
 .header {
-  position: absolute;
+  position: fixed;
   top: 0;
   left: 0;
   width: 100%;
   z-index: 100;
   padding: 20px 40px;
-  background: #2f4243a6;
+  background: transparent;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.header.scrolled {
+  background: #1d382e;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
 }
 
 .nav {
@@ -112,11 +131,9 @@ const menuOpen = ref(false)
 
 .mobile-toggle {
   display: none;
-
   background: transparent;
   border: none;
   color: white;
-
   font-size: 1.6rem;
   cursor: pointer;
 }
@@ -181,27 +198,20 @@ const menuOpen = ref(false)
     position: absolute;
     top: 100%;
     left: 0;
-
     width: 100%;
-
     background: rgba(20, 30, 30, 0.97);
-
     display: flex;
     flex-direction: column;
     align-items: center;
-
     padding: 20px;
   }
 
   .mobile-menu a {
     color: white;
     text-decoration: none;
-
     width: 100%;
     text-align: center;
-
     padding: 12px 0;
-
     font-size: 1rem;
   }
 }
