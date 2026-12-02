@@ -1,6 +1,6 @@
 <template>
   <section class="offer">
-    <h2>What I have to <span>offer</span> you</h2>
+    <h2>What I have to <span>offer</span> you 7</h2>
 
     <div class="cards">
       <!-- Personal Growth -->

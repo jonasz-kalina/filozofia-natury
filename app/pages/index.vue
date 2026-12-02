@@ -7,8 +7,8 @@
     <OfferSection />
     <QuoteSection />
     <!-- <ProcessSection /> -->
-    <BlogSection />
-    <BlogTeaser />
+    <ReviewsSection />
+    <!-- <BlogTeaser /> -->
     <QuoteSection2 />
     <ImageCarousel />
     <Footer />

@@ -1,7 +1,7 @@
 <template>
   <section class="quote">
     <div class="quote-content">
-      <span class="label">It's your time now</span>
+      <span class="label">It's your time now 5</span>
       <blockquote>
         “Just as trees weather seasons, find strength in your adaptability. Let your journey be a tapestry of growth, and remember, even the darkest woods have the potential for the brightest paths.”
       </blockquote>

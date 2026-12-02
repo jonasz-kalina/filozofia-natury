@@ -1,0 +1,82 @@
+[
+  {
+    "index": 1,
+    "slug": "niezwykle-doswiadczenie",
+    "author": "Anna K.",
+    "date": "12.11.2025",
+    "title": "Niezwykłe doświadczenie",
+    "rating": 5,
+    "image": "https://images.pexels.com/photos/5473082/pexels-photo-5473082.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "excerpt": "Spacer po lesie z przewodnikiem całkowicie zmienił moje spojrzenie na naturę. Cisza i uważność na każdym kroku...",
+    "content": [
+      "Spacer po lesie z przewodnikiem całkowicie zmienił moje spojrzenie na naturę.",
+      "Cisza, uważność i spokój na każdym kroku. Każde drzewo, każdy dźwięk i każdy oddech miały znaczenie.",
+      "Wróciłam do domu z głową pełną spokoju i sercem pełnym wdzięczności. To było dokładnie to, czego potrzebowałam.",
+      "Polecam każdej kobiecie, która chce na chwilę zwolnić i naprawdę poczuć las."
+    ]
+  },
+  {
+    "index": 2,
+    "slug": "polecam-z-calego-serca",
+    "author": "Magda W.",
+    "date": "03.10.2025",
+    "title": "Polecam z całego serca",
+    "rating": 5,
+    "image": "https://images.pexels.com/photos/8560479/pexels-photo-8560479.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "excerpt": "Profesjonalne podejście, piękne miejsca i autentyczna atmosfera. Wróciłam do domu z głową pełną spokoju...",
+    "content": [
+      "Profesjonalne podejście, piękne miejsca i autentyczna atmosfera.",
+      "Prowadząca wiedziała, kiedy mówić, a kiedy pozwolić lasowi przemówić.",
+      "Wróciłam do domu z głową pełną spokoju i nową perspektywą. Zdecydowanie warto poświęcić ten czas tylko dla siebie.",
+      "Organizacja na najwyższym poziomie."
+    ]
+  },
+  {
+    "index": 3,
+    "slug": "magia-lasu",
+    "author": "Kasia L.",
+    "date": "21.09.2025",
+    "title": "Magia lasu",
+    "rating": 4.5,
+    "image": "https://images.pexels.com/photos/8865426/pexels-photo-8865426.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "excerpt": "Każda chwila była wyjątkowa i pełna magii. Las naprawdę potrafi leczyć...",
+    "content": [
+      "Każda chwila była wyjątkowa i pełna magii.",
+      "Dziękuję za te wspomnienia i nowe spojrzenie na codzienne życie. Las naprawdę potrafi leczyć.",
+      "Jedyny drobny minus to trochę za mało czasu na swobodne rozmowy na końcu, ale ogólnie doświadczenie było cudowne.",
+      "Na pewno wrócę."
+    ]
+  },
+  {
+    "index": 4,
+    "slug": "warto-bylo",
+    "author": "Basia R.",
+    "date": "08.08.2025",
+    "title": "Warto było",
+    "rating": 5,
+    "image": "https://images.pexels.com/photos/7450291/pexels-photo-7450291.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "excerpt": "Świetna organizacja i autentyczna atmosfera od samego początku. Człowiek czuje się zaopiekowany...",
+    "content": [
+      "Świetna organizacja i autentyczna atmosfera od samego początku.",
+      "Człowiek czuje się zaopiekowany, a jednocześnie ma przestrzeń na własne przemyślenia.",
+      "Na pewno wrócę — tym razem może z kimś bliskim.",
+      "Polecam każdej, kto chce zwolnić tempo i pobyć chwilę w ciszy."
+    ]
+  },
+  {
+    "index": 5,
+    "slug": "cisza-i-spokoj",
+    "author": "Ewa M.",
+    "date": "15.07.2025",
+    "title": "Cisza i spokój",
+    "rating": 5,
+    "image": "https://images.pexels.com/photos/5473385/pexels-photo-5473385.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "excerpt": "Dokładnie tego potrzebowałam. Cisza, spokój i uważność w każdym kroku...",
+    "content": [
+      "Dokładnie tego potrzebowałam. Cisza, spokój i uważność w każdym kroku.",
+      "Polecam każdej kobiecie, która chce zwolnić i na chwilę odciąć się od codziennego hałasu.",
+      "To doświadczenie zostaje z człowiekiem na długo po powrocie do domu.",
+      "Dziękuję za te chwile."
+    ]
+  }
+]

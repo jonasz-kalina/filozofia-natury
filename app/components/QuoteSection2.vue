@@ -1,7 +1,7 @@
 <template>
   <section class="quote">
     <div class="quote-content">
-      <span class="label">It's your time now</span>
+      <span class="label">It's your time now 6</span>
       <blockquote>
         “Embrace the whispers of the wind through the leaves, for they carry the secrets of resilience and renewal. Just as the forest finds strength in its interconnectedness, may you draw power from your roots and reach for the light, knowing that even in the darkest of times, growth is inevitable.”
       </blockquote>

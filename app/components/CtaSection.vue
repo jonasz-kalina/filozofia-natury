@@ -3,7 +3,7 @@
     <div class="cta-content">
       <h2>Are you ready to take charge of your life and achieve your full potential?</h2>
       <p>
-        Look no further! Sylvan is here to guide you on your journey towards personal growth, success, and fulfillment.
+        Look no further! Sylvan is here to guide you on your journey towards personal growth, success, and fulfillment. 8
       </p>
       <button class="btn">Sign Up</button>
     </div>
