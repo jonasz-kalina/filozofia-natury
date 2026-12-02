@@ -31,7 +31,7 @@
 .content-image {
   display: flex;
   align-items: center;
-  gap: 140px;
+  gap: 60px;
   background: #dde4d7;
   padding: 70px 0 70px 0;
   overflow: hidden;
@@ -43,12 +43,14 @@
 
 .content-box {
   flex: 0 0 34%;
+  min-width: 0;
   background: #dde4d7;
   color: #1d382e;
   padding: 50px 40px;
   border-radius: 30px;
   margin-left: 0;
   margin-right: 40px;
+  box-sizing: border-box;
 }
 
 .content-image.right .content-box {
@@ -68,8 +70,10 @@
   font-size: 1rem;
   line-height: 1.7;
   opacity: 0.9;
-  max-width: 420px;
+  max-width: 100%;
   color: #1d382e;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
 }
 
 .btn {
@@ -110,7 +114,7 @@
 
 @media (max-width: 1250px) {
   .content-image {
-    gap: 80px;
+    gap: 40px;
   }
 
   .content-box {
@@ -142,7 +146,7 @@
 
 @media (max-width: 1100px) {
   .content-image {
-    gap: 50px;
+    gap: 30px;
   }
 
   .content-box {
@@ -174,7 +178,7 @@
 
 @media (max-width: 900px) {
   .content-image {
-    gap: 30px;
+    gap: 20px;
   }
 
   .content-box {
