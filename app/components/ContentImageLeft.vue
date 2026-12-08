@@ -57,7 +57,7 @@
 }
 
 .content-box h2 {
-  font-size: 4rem;
+  font-size: 3rem;
   font-weight: 500;
   line-height: 0.9;
   margin: 0 0 25px;
