@@ -1,16 +1,16 @@
 <template>
   <section class="content-image left">
     <div class="content-box">
-      <h2>Wyjazdy dla kobiet po 50</h2>
+      <h2>Wyjazdy dla kobiet po 50.</h2>
 
       <p>
-        Greetings, dear souls! I am Sylvan, your guide through the
-        verdant realms of personal growth and empowerment.
-        Nestled in the heart of nature, I draw inspiration from the
-        wisdom of the forest to help you navigate the intricate paths
-        of your own journey. With roots deeply anchored in resilience
-        and branches reaching for the skies of limitless potential,
-        I invite you to embrace change and flourish.
+        Wyjazdy dla kobiet po 50 stworzyłam z myślą o cichej prawdzie, o której wciąż mówi się
+        za mało – o tym wyjątkowym momencie życia, w którym (tak jak ja dzisiaj, mając 50 lat)
+        przestajesz już wszystkim coś udowadniać i zaczynasz pytać samą siebie: „czego teraz
+        potrzebuję ja?”. Pięćdziesiątka to nie zjazd w dół, ale zaskakujący początek nowej
+        wolności. To czas, gdy masz już za sobą wiele życiowych ról, zyskujesz bezcenną mądrość i
+        coraz wyraźniej czujesz, że powierzchowny zgiełk Cię męczy, a ciało i dusza domagają się
+        prawdy, spokoju oraz głębokiego kontaktu z samą sobą.
       </p>
 
       <button class="btn">
