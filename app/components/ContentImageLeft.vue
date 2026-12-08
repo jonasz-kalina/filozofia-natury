@@ -1,5 +1,5 @@
 <template>
-  <section class="content-image left">
+  <section class="content-image left" :class="{ expanded: expanded }">
     <div class="content-box">
       <h2>Wyjazdy dla kobiet po 50</h2>
 
@@ -12,6 +12,10 @@
       </p>
 
       <div v-else class="expanded-content">
+        <div class="image-box expanded-image">
+          <img src="/images/about.jpg" alt="Sylvan" />
+        </div>
+
         <p>
           <strong>Wyjazdy dla kobiet po 50</strong> stworzyłam z myślą o cichej prawdzie, o której wciąż mówi się
           za mało – o tym wyjątkowym momencie życia, w którym (tak jak ja dzisiaj, mając 50 lat)
@@ -142,11 +146,8 @@
       </button>
     </div>
 
-    <div class="image-box">
-      <img
-        src="/images/about.jpg"
-        alt="Sylvan"
-      />
+    <div class="image-box" v-if="!expanded">
+      <img src="/images/about.jpg" alt="Sylvan" />
     </div>
   </section>
 </template>
@@ -167,8 +168,17 @@ const expanded = ref(false)
   overflow: hidden;
 }
 
+.content-image.expanded {
+  display: block;
+  padding: 60px 5vw;
+}
+
 .content-image.left {
   padding: 70px 0 70px 0;
+}
+
+.content-image.expanded.left {
+  padding: 60px 5vw;
 }
 
 .content-box {
@@ -182,9 +192,22 @@ const expanded = ref(false)
   transition: all 0.3s ease;
 }
 
+.content-image.expanded .content-box {
+  flex: none;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+}
+
 .content-image.left .content-box {
   margin-right: 0;
   margin-left: 90px;
+}
+
+.content-image.expanded.left .content-box {
+  margin-left: 0;
 }
 
 .content-box h2 {
@@ -205,10 +228,15 @@ const expanded = ref(false)
   margin: 0 0 1em;
 }
 
+.content-image.expanded .content-box p,
+.content-image.expanded .expanded-content p {
+  max-width: none;
+}
+
 .expanded-content h3 {
-  font-size: 1.4rem;
+  font-size: 1.5rem;
   font-weight: 500;
-  margin: 32px 0 16px;
+  margin: 36px 0 16px;
   line-height: 1.25;
   color: #e85a2a;
   font-style: italic;
@@ -218,6 +246,10 @@ const expanded = ref(false)
   margin: 0 0 1.4em 1.2em;
   padding: 0;
   max-width: 420px;
+}
+
+.content-image.expanded .expanded-content ul {
+  max-width: none;
 }
 
 .expanded-content li {
@@ -257,6 +289,16 @@ const expanded = ref(false)
   overflow: hidden;
   border-radius: 42px 0 0 42px;
   align-self: center;
+}
+
+.image-box.expanded-image {
+  float: right;
+  width: 380px;
+  max-width: 42%;
+  margin: 0 0 24px 36px;
+  aspect-ratio: 1.35 / 1;
+  border-radius: 20px;
+  flex: none;
 }
 
 .image-box img {
@@ -361,6 +403,13 @@ const expanded = ref(false)
   .image-box {
     flex: 1;
   }
+
+  .image-box.expanded-image {
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 20px 0;
+  }
 }
 
 /* MOBILE */
@@ -373,17 +422,21 @@ const expanded = ref(false)
     gap: 20px;
   }
 
+  .content-image.expanded {
+    padding: 40px 20px;
+  }
+
   .content-box {
-    width: calc(100% - 40px);
-    max-width: 650px;
+    width: 100%;
+    max-width: none;
     box-sizing: border-box;
     margin-left: 0 !important;
     margin-right: 0 !important;
   }
 
   .image-box {
-    width: calc(100% - 40px);
-    max-width: 650px;
+    width: 100%;
+    max-width: none;
     box-sizing: border-box;
     border-radius: 30px;
     aspect-ratio: 1.5 / 1;
