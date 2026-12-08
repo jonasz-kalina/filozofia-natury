@@ -13,9 +13,9 @@
         prawdy, spokoju oraz głębokiego kontaktu z samą sobą.
       </p>
 
-      <button class="btn">
+      <NuxtLink to="/retreats" class="btn">
         Czytaj Więcej
-      </button>
+      </NuxtLink>
     </div>
 
     <div class="image-box">
@@ -80,6 +80,12 @@
   border: none;
   border-radius: 40px;
   cursor: pointer;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
 }
 
 .btn:hover {
