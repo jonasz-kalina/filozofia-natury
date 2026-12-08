@@ -1,7 +1,7 @@
 <template>
   <section class="content-image left">
     <div class="content-box">
-      <h2>Wyjazdy dla kobiet po 50.</h2>
+      <h2>Wyjazdy dla kobiet po 50</h2>
 
       <p>
         Wyjazdy dla kobiet po 50 stworzyłam z myślą o cichej prawdzie, o której wciąż mówi się
@@ -14,7 +14,7 @@
       </p>
 
       <button class="btn">
-        Learn More
+        Czytaj Więcej
       </button>
     </div>
 
