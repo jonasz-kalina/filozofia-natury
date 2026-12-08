@@ -235,7 +235,7 @@ const expanded = ref(false)
 
 .expanded-content h3 {
   font-size: 1.5rem;
-  font-weight: 500;
+  font-weight: 700;
   margin: 36px 0 16px;
   line-height: 1.25;
   color: #1d382e;   /* było #e85a2a */
