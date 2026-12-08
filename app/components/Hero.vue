@@ -4,7 +4,7 @@
 
     <div class="hero-content">
       <h1>Natura</h1>
-      <p>Teraz nadszedł Twój czas na zmiany</p>
+      <p>Prawdziwa mądrość jest w Tobie</p>
     </div>
 
     <svg class="skew" viewBox="0 0 1440 100" preserveAspectRatio="none">
