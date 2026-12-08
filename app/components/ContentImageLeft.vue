@@ -220,7 +220,7 @@ const expanded = ref(false)
 
 .content-box p,
 .expanded-content p {
-  font-size: 1rem;
+  font-size: 1.15rem;
   line-height: 1.7;
   opacity: 0.9;
   max-width: 420px;
@@ -238,7 +238,7 @@ const expanded = ref(false)
   font-weight: 700;
   margin: 36px 0 16px;
   line-height: 1.25;
-  color: #1d382e;   /* było #e85a2a */
+  color: #1d382e;
   font-style: italic;
 }
 
@@ -253,7 +253,7 @@ const expanded = ref(false)
 }
 
 .expanded-content li {
-  font-size: 1rem;
+  font-size: 1.15rem;
   line-height: 1.7;
   margin-bottom: 0.5em;
   color: #1d382e;
@@ -262,7 +262,7 @@ const expanded = ref(false)
 
 .signature {
   margin-top: 24px;
-  font-size: 1.1rem;
+  font-size: 1.15rem;
 }
 
 .btn {
@@ -332,7 +332,7 @@ const expanded = ref(false)
 
   .content-box p,
   .expanded-content p {
-    font-size: 0.95rem;
+    font-size: 1.1rem;
     line-height: 1.6;
   }
 
@@ -361,7 +361,7 @@ const expanded = ref(false)
 
   .content-box p,
   .expanded-content p {
-    font-size: 0.9rem;
+    font-size: 1.05rem;
     line-height: 1.55;
   }
 
@@ -391,7 +391,7 @@ const expanded = ref(false)
 
   .content-box p,
   .expanded-content p {
-    font-size: 0.88rem;
+    font-size: 1rem;
     line-height: 1.5;
   }
 
