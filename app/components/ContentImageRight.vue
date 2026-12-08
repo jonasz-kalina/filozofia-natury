@@ -30,8 +30,8 @@
 <style scoped>
 .content-image {
   display: flex;
-  align-items: center;
-  gap: 60px;
+  align-items: flex-start;
+  gap: 80px;
   background: #dde4d7;
   padding: 70px 0 70px 0;
   overflow: hidden;
@@ -42,42 +42,41 @@
 }
 
 .content-box {
-  flex: 0 0 34%;
-  min-width: 0;
+  flex: 0 0 40%;
   background: #dde4d7;
   color: #1d382e;
   padding: 50px 40px;
   border-radius: 30px;
   margin-left: 0;
-  margin-right: 40px;
-  box-sizing: border-box;
+  margin-right: 8vw;
+  transition: all 0.3s ease;
+  align-self: center;
 }
 
 .content-image.right .content-box {
   margin-left: 0;
-  margin-right: 40px;
+  margin-right: 8vw;
 }
 
 .content-box h2 {
-  font-size: 4rem;
+  font-size: clamp(1.8rem, 2.4vw, 2.8rem);
   font-weight: 500;
-  line-height: 0.9;
+  line-height: 1.05;
   margin: 0 0 25px;
   color: #1d382e;
 }
 
 .content-box p {
-  font-size: 1rem;
+  font-size: 1.15rem;
   line-height: 1.7;
   opacity: 0.9;
-  max-width: 100%;
+  max-width: 420px;
   color: #1d382e;
-  word-wrap: break-word;
-  overflow-wrap: break-word;
+  margin: 0 0 1em;
 }
 
 .btn {
-  margin-top: 30px;
+  margin-top: 20px;
   padding: 14px 40px;
   background: #e85a2a;
   color: #ffffff;
@@ -92,17 +91,19 @@
 }
 
 .image-box {
-  flex: 0 0 63%;
-  aspect-ratio: 1.8 / 1;
+  flex: 0 0 46%;
+  aspect-ratio: 1.15 / 1;
   overflow: hidden;
   border-radius: 0 42px 42px 0;
+  align-self: center;
+  margin-right: auto;
 }
 
 .image-box img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
+  object-position: center 30%;
   transition: transform 0.8s ease;
 }
 
@@ -114,30 +115,34 @@
 
 @media (max-width: 1250px) {
   .content-image {
-    gap: 40px;
+    gap: 50px;
   }
 
   .content-box {
     padding: 40px 32px;
-    margin-right: 30px;
+    margin-right: 6vw;
   }
 
   .content-image.right .content-box {
-    margin-right: 30px;
+    margin-right: 6vw;
   }
 
   .content-box h2 {
-    font-size: 3.2rem;
-    margin-bottom: 20px;
+    font-size: clamp(1.7rem, 2.6vw, 2.4rem);
+    margin-bottom: 18px;
   }
 
   .content-box p {
-    font-size: 0.95rem;
+    font-size: 1.1rem;
     line-height: 1.6;
   }
 
+  .image-box {
+    aspect-ratio: 1.05 / 1;
+  }
+
   .btn {
-    margin-top: 24px;
+    margin-top: 18px;
     padding: 12px 32px;
   }
 }
@@ -146,30 +151,34 @@
 
 @media (max-width: 1100px) {
   .content-image {
-    gap: 30px;
+    gap: 36px;
   }
 
   .content-box {
     padding: 30px 24px;
-    margin-right: 20px;
+    margin-right: 4vw;
   }
 
   .content-image.right .content-box {
-    margin-right: 20px;
+    margin-right: 4vw;
   }
 
   .content-box h2 {
-    font-size: 2.8rem;
-    margin-bottom: 18px;
+    font-size: clamp(1.55rem, 2.8vw, 2.1rem);
+    margin-bottom: 16px;
   }
 
   .content-box p {
-    font-size: 0.9rem;
+    font-size: 1.05rem;
     line-height: 1.55;
   }
 
+  .image-box {
+    aspect-ratio: 0.95 / 1;
+  }
+
   .btn {
-    margin-top: 18px;
+    margin-top: 16px;
     padding: 10px 28px;
   }
 }
@@ -178,36 +187,36 @@
 
 @media (max-width: 900px) {
   .content-image {
-    gap: 20px;
+    gap: 24px;
   }
 
   .content-box {
-    flex: 0 0 300px;
+    flex: 0 0 320px;
     padding: 24px 20px;
-    margin-right: 16px;
+    margin-right: 24px;
   }
 
   .content-image.right .content-box {
-    margin-right: 16px;
+    margin-right: 24px;
   }
 
   .content-box h2 {
-    font-size: 2.4rem;
-    margin-bottom: 16px;
+    font-size: clamp(1.45rem, 3vw, 1.9rem);
+    margin-bottom: 14px;
   }
 
   .content-box p {
-    font-size: 0.88rem;
+    font-size: 1rem;
     line-height: 1.5;
   }
 
-  .btn {
-    margin-top: 16px;
-    padding: 10px 24px;
+  .image-box {
+    aspect-ratio: 0.85 / 1;
   }
 
-  .image-box {
-    flex: 1;
+  .btn {
+    margin-top: 14px;
+    padding: 10px 24px;
   }
 }
 
@@ -222,19 +231,25 @@
   }
 
   .content-box {
-    width: calc(100% - 40px);
-    max-width: 650px;
+    width: 100%;
+    max-width: none;
     box-sizing: border-box;
     margin-left: 0 !important;
     margin-right: 0 !important;
   }
 
+  .content-box h2 {
+    font-size: 1.9rem;
+    line-height: 1.1;
+  }
+
   .image-box {
-    width: calc(100% - 40px);
-    max-width: 650px;
+    width: 100%;
+    max-width: none;
     box-sizing: border-box;
     border-radius: 30px;
-    aspect-ratio: 1.5 / 1;
+    aspect-ratio: 1.2 / 1;
+    margin-right: 0;
   }
 }
 </style>

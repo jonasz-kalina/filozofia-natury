@@ -182,14 +182,15 @@ const expanded = ref(false)
 }
 
 .content-box {
-  flex: 0 0 34%;
+  flex: 0 0 40%;
   background: #dde4d7;
   color: #1d382e;
   padding: 50px 40px;
   border-radius: 30px;
   margin-right: 0;
-  margin-left: 90px;
+  margin-left: 12vw;
   transition: all 0.3s ease;
+  align-self: center;
 }
 
 .content-image.expanded .content-box {
@@ -203,7 +204,7 @@ const expanded = ref(false)
 
 .content-image.left .content-box {
   margin-right: 0;
-  margin-left: 90px;
+  margin-left: 12vw;
 }
 
 .content-image.expanded.left .content-box {
@@ -211,9 +212,9 @@ const expanded = ref(false)
 }
 
 .content-box h2 {
-  font-size: 2.2rem;
+  font-size: clamp(1.8rem, 2.4vw, 2.8rem);
   font-weight: 500;
-  line-height: 0.9;
+  line-height: 1.05;
   margin: 0 0 25px;
   color: #1d382e;
 }
@@ -284,19 +285,20 @@ const expanded = ref(false)
 }
 
 .image-box {
-  flex: 0 0 63%;
-  aspect-ratio: 1.8 / 1;
+  flex: 0 0 46%;
+  aspect-ratio: 1.15 / 1;
   overflow: hidden;
   border-radius: 42px 0 0 42px;
   align-self: center;
+  margin-left: auto;
 }
 
 .image-box.expanded-image {
   float: right;
-  width: 380px;
-  max-width: 42%;
+  width: 340px;
+  max-width: 38%;
   margin: 0 0 24px 36px;
-  aspect-ratio: 1.35 / 1;
+  aspect-ratio: 1.15 / 1;
   border-radius: 20px;
   flex: none;
 }
@@ -305,7 +307,7 @@ const expanded = ref(false)
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
+  object-position: center 30%;
   transition: transform 0.8s ease;
 }
 
@@ -318,16 +320,16 @@ const expanded = ref(false)
 @media (max-width: 1250px) {
   .content-box {
     padding: 40px 32px;
-    margin-left: 60px;
+    margin-left: 8vw;
   }
 
   .content-image.left .content-box {
-    margin-left: 60px;
+    margin-left: 8vw;
   }
 
   .content-box h2 {
-    font-size: 2.6rem;
-    margin-bottom: 20px;
+    font-size: clamp(1.7rem, 2.6vw, 2.4rem);
+    margin-bottom: 18px;
   }
 
   .content-box p,
@@ -336,8 +338,12 @@ const expanded = ref(false)
     line-height: 1.6;
   }
 
+  .image-box {
+    aspect-ratio: 1.05 / 1;
+  }
+
   .btn {
-    margin-top: 20px;
+    margin-top: 18px;
     padding: 12px 32px;
   }
 }
@@ -347,22 +353,26 @@ const expanded = ref(false)
 @media (max-width: 1100px) {
   .content-box {
     padding: 30px 24px;
-    margin-left: 40px;
+    margin-left: 6vw;
   }
 
   .content-image.left .content-box {
-    margin-left: 40px;
+    margin-left: 6vw;
   }
 
   .content-box h2 {
-    font-size: 2.2rem;
-    margin-bottom: 18px;
+    font-size: clamp(1.55rem, 2.8vw, 2.1rem);
+    margin-bottom: 16px;
   }
 
   .content-box p,
   .expanded-content p {
     font-size: 1.05rem;
     line-height: 1.55;
+  }
+
+  .image-box {
+    aspect-ratio: 0.95 / 1;
   }
 
   .btn {
@@ -375,18 +385,18 @@ const expanded = ref(false)
 
 @media (max-width: 900px) {
   .content-box {
-    flex: 0 0 300px;
+    flex: 0 0 320px;
     padding: 24px 20px;
-    margin-left: 30px;
+    margin-left: 24px;
   }
 
   .content-image.left .content-box {
-    margin-left: 30px;
+    margin-left: 24px;
   }
 
   .content-box h2 {
-    font-size: 1.9rem;
-    margin-bottom: 16px;
+    font-size: clamp(1.45rem, 3vw, 1.9rem);
+    margin-bottom: 14px;
   }
 
   .content-box p,
@@ -395,13 +405,13 @@ const expanded = ref(false)
     line-height: 1.5;
   }
 
+  .image-box {
+    aspect-ratio: 0.85 / 1;
+  }
+
   .btn {
     margin-top: 14px;
     padding: 10px 24px;
-  }
-
-  .image-box {
-    flex: 1;
   }
 
   .image-box.expanded-image {
@@ -434,12 +444,18 @@ const expanded = ref(false)
     margin-right: 0 !important;
   }
 
+  .content-box h2 {
+    font-size: 1.9rem;
+    line-height: 1.1;
+  }
+
   .image-box {
     width: 100%;
     max-width: none;
     box-sizing: border-box;
     border-radius: 30px;
-    aspect-ratio: 1.5 / 1;
+    aspect-ratio: 1.2 / 1;
+    margin-left: 0;
   }
 }
 </style>
