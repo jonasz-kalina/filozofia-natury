@@ -51,15 +51,6 @@
         </div>
       </div>
     </div>
-
-    <div class="section-quote" :style="{ opacity: quoteOpacity }">
-      <h2>
-        W lesie odnajdujemy to, czego szukamy w sobie.<br>
-        Cisza, oddech i obecność. To, co zostaje, gdy świat zwalnia.<br>
-        Historie, które zabieramy ze sobą dalej.<br>
-        Chwile, które nie potrzebują słów, a zostają na długo.
-      </h2>
-    </div>
   </section>
 </template>
 
@@ -75,7 +66,6 @@ const offset = ref(0)
 const section = ref(null)
 const currentIndex = ref(1)
 const progressPercent = ref(0)
-const quoteOpacity = ref(1)
 
 const cardWidth = 420
 const gap = 24
@@ -87,10 +77,7 @@ function goToReview(slug) {
 function onScroll() {
   if (!section.value) return
   const rect = section.value.getBoundingClientRect()
-  const sticky = section.value.querySelector('.reviews-sticky')
-  const stickyHeight = sticky ? sticky.offsetHeight : window.innerHeight
-  const scrollRange = section.value.offsetHeight - stickyHeight
-
+  const scrollRange = section.value.offsetHeight - window.innerHeight
   if (rect.top <= 0 && Math.abs(rect.top) < scrollRange) {
     const progress = Math.abs(rect.top) / scrollRange
     const trackWidth = reviews.length * (cardWidth + gap)
@@ -98,11 +85,6 @@ function onScroll() {
     offset.value = -Math.min(progress * maxOffset, maxOffset)
     progressPercent.value = progress * 100
     currentIndex.value = Math.min(Math.ceil(progress * reviews.length) || 1, reviews.length)
-    quoteOpacity.value = Math.max(0, 1 - progress * 1.1)
-  } else if (rect.top > 0) {
-    quoteOpacity.value = 1
-  } else {
-    quoteOpacity.value = 0
   }
 }
 
@@ -118,8 +100,8 @@ onUnmounted(() => {
 
 <style scoped>
 .reviews-section {
-  background: #1d382e !important;
-  height: 120vh !important;
+  background: #1d382e;
+  height: 160vh;
   position: relative;
   z-index: 1;
 }
@@ -127,41 +109,17 @@ onUnmounted(() => {
 .reviews-sticky {
   position: sticky;
   top: 0;
-  height: 46vh !important;
+  height: 100vh;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  padding-top: 28px !important;
-  padding-bottom: 6px !important;
+  padding-top: 80px;
   overflow: hidden;
   z-index: 2;
-  background: #1d382e !important;
-}
-
-.section-quote {
-  position: absolute;
-  bottom: 4%;
-  left: 0;
-  width: 100%;
-  text-align: center;
-  pointer-events: none;
-  transition: opacity 0.2s ease;
-}
-
-.section-quote h2 {
-  font-size: 2.6rem;
-  font-weight: 500;
-  color: #f0f5f2;
-  margin: 0;
-  line-height: 1.45;
-  max-width: 780px;
-  margin-left: auto;
-  margin-right: auto;
-  opacity: 0.82;
 }
 
 .reviews-header {
-  padding: 0 50px 4px;
+  padding: 0 50px 40px;
   max-width: 820px;
   position: relative;
   z-index: 3;
@@ -390,9 +348,8 @@ onUnmounted(() => {
   display: flex;
   align-items: center;
   gap: 16px;
-  padding: 20px 50px 20px !important;
+  padding: 40px 50px 0;
   max-width: 90%;
-  margin-top: auto !important;
 }
 
 .progress-bar span {
@@ -414,31 +371,11 @@ onUnmounted(() => {
   transition: width 0.05s linear;
 }
 
-@media (max-height: 1000px) {
-  .reviews-section {
-    height: 140vh !important;
-  }
-  .reviews-sticky {
-    height: 75vh !important;
-    padding-top: 20px !important;
-    padding-bottom: 4px !important;
-  }
-  .reviews-header h2 {
-    font-size: 2.4rem;
-  }
-  .section-quote h2 {
-    font-size: 2rem;
-  }
-  .progress-bar {
-    padding: 16px 50px 16px !important;
-  }
-}
-
 @media (max-width: 900px) {
-  .reviews-section { height: auto !important; }
+  .reviews-section { height: auto; }
   .reviews-sticky { 
     position: relative; 
-    height: auto !important; 
+    height: auto; 
     padding: 40px 0; 
   }
   .reviews-content { transform: none !important; padding-left: 20px; }
@@ -446,7 +383,6 @@ onUnmounted(() => {
   .review-card { width: 300px; height: 480px; }
   .reviews-header { padding: 0 20px 30px; max-width: 100%; }
   .reviews-header h2 { font-size: 2.2rem; }
-  .section-quote { display: none; }
   .progress-bar { display: none; }
 }
 </style>
