@@ -2,7 +2,7 @@
   <section id="reviews" class="reviews-section" ref="section">
     <div class="reviews-sticky">
       <div class="reviews-header">
-        <span class="label">OPINIE</span>
+        <span class="label">OPINIE.</span>
         <h2>Historie i wrażenia osób, które z nami były</h2>
       </div>
 
@@ -377,20 +377,20 @@ onUnmounted(() => {
 /* Full HD i niższe – kontener wyższy, karty bez zmian */
 @media (max-height: 1000px) {
   .reviews-section {
-    height: 200vh;
+    height: 210vh;
   }
   .reviews-sticky {
-    height: 115vh;
-    padding-top: 40px;
+    height: 125vh;
+    padding-top: 30px;
   }
   .reviews-header {
-    padding-bottom: 20px;
+    padding-bottom: 16px;
   }
   .reviews-header h2 {
-    font-size: 2.6rem;
+    font-size: 2.5rem;
   }
   .progress-bar {
-    padding: 20px 50px 16px;
+    padding: 16px 50px 12px;
   }
 }
 
