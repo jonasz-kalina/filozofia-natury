@@ -3,7 +3,7 @@
     <div class="reviews-sticky">
       <div class="reviews-header">
         <span class="label">OPINIE</span>
-        <h2>Historie i wrażenia osób, które z nami były..</h2>
+        <h2>Historie i wrażenia osób, które z nami były?</h2>
       </div>
 
       <div class="reviews-content" :style="{ transform: `translateX(${offset}px)` }">
@@ -371,61 +371,19 @@ onUnmounted(() => {
   transition: width 0.05s linear;
 }
 
-/* Full HD i mniejsze */
-@media (max-width: 1400px) {
-  .review-card {
-    width: 380px;
-    height: 480px;
-    padding: 30px 26px;
-  }
-  .card-number {
-    font-size: 6.5rem;
-    top: 32px;
-    right: 16px;
-  }
-  .reviews-header h2 {
-    font-size: 2.8rem;
-  }
-}
-
-/* Full HD laptopy (wysokość ekranu) */
-@media (max-height: 1000px) {
+/* Tylko na niskich ekranach (Full HD laptopy) */
+@media (max-height: 950px) {
   .reviews-sticky {
-    padding-top: 30px;
+    padding-top: 40px;
   }
-
   .reviews-header {
-    padding-bottom: 16px;
+    padding-bottom: 20px;
   }
-
   .reviews-header h2 {
-    font-size: 2.4rem;
+    font-size: 2.6rem;
   }
-
-  .review-card {
-    width: 360px;
-    height: 420px;
-    padding: 24px 22px;
-  }
-
-  .card-number {
-    font-size: 5.5rem;
-    top: 20px;
-    right: 14px;
-  }
-
-  .review-card h3 {
-    font-size: 1.4rem;
-  }
-
-  .excerpt {
-    font-size: 0.85rem;
-    -webkit-line-clamp: 3;
-    line-clamp: 3;
-  }
-
   .progress-bar {
-    padding: 16px 50px 16px;
+    padding: 20px 50px 10px;
   }
 }
 
@@ -438,7 +396,7 @@ onUnmounted(() => {
   }
   .reviews-content { transform: none !important; padding-left: 20px; }
   .reviews-track { overflow-x: auto; width: 100%; padding-bottom: 20px; }
-  .review-card { width: 300px; height: 440px; }
+  .review-card { width: 300px; height: 480px; }
   .reviews-header { padding: 0 20px 30px; max-width: 100%; }
   .reviews-header h2 { font-size: 2.2rem; }
 }
