@@ -3,8 +3,7 @@
     <div class="reviews-sticky">
       <div class="reviews-header">
         <span class="label">OPINIE</span>
-        <h2>Co mówią <span>o nas</span></h2>
-        <p>Historie i wrażenia osób, które z nami były...</p>
+        <h2>Historie i wrażenia osób, które z nami były</h2>
       </div>
 
       <div class="reviews-content" :style="{ transform: `translateX(${offset}px)` }">
@@ -121,7 +120,7 @@ onUnmounted(() => {
 
 .reviews-header {
   padding: 0 50px 40px;
-  max-width: 500px;
+  max-width: 820px;
   position: relative;
   z-index: 3;
 }
@@ -134,16 +133,11 @@ onUnmounted(() => {
 }
 
 .reviews-header h2 {
-  font-size: 3.6rem;
+  font-size: 3.2rem;
   font-weight: 500;
   margin: 6px 0 12px;
-  line-height: 0.95;
+  line-height: 1;
   color: #f0f5f2;
-}
-
-.reviews-header h2 span {
-  font-style: italic;
-  color: #e85a2a;
 }
 
 .reviews-header p {
@@ -393,8 +387,8 @@ onUnmounted(() => {
   .reviews-content { transform: none !important; padding-left: 20px; }
   .reviews-track { overflow-x: auto; width: 100%; padding-bottom: 20px; }
   .review-card { width: 300px; height: 480px; }
-  .reviews-header { padding: 0 20px 30px; }
-  .reviews-header h2 { font-size: 2.4rem; }
+  .reviews-header { padding: 0 20px 30px; max-width: 100%; }
+  .reviews-header h2 { font-size: 2.2rem; white-space: normal; }
   .excerpt { 
     -webkit-line-clamp: 4;
     line-clamp: 4;
