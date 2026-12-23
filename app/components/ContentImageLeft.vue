@@ -111,6 +111,38 @@
           <li>Cenisz ciszę, las i widok na wodę, a zamiast hotelowego przepychu wolisz prawdziwe jedzenie i kontakt z drugim człowiekiem bez udawania.</li>
         </ul>
 
+        <h3>Dlaczego uczestniczki wybierają moje wyjazdy dla kobiet po 50?</h3>
+
+        <p>
+          <strong>1. Bo szukają zwyczajności, a nie fajerwerków</strong><br>
+          W świecie, w którym wszystko ma być spektakularne, moje wyjazdy dla kobiet po 50 dają przestrzeń na zwykłe, spokojne bycie. Bez napiętego grafiku, motywacyjnych haseł i udawania. Tutaj nikt nie każe Ci siebie „naprawiać” – możesz po prostu odłożyć telefon i odetchnąć.
+        </p>
+
+        <p>
+          <strong>2. Bo spotykamy się w prawdziwej strefie ciszy</strong><br>
+          Nasz dom w Kretowinach stoi z widokiem na jezioro Narie, gdzie nie słychać silników motorówek, a tuż za progiem zaczynają się dzikie lasy i rezerwaty. To miejsce, w którym przebodźcowany umysł wreszcie zwalnia, a Ty masz szansę usłyszeć swój własny, cichy głos.
+        </p>
+
+        <p>
+          <strong>3. Bo łączę wiedzę o naturze z refleksją o życiu</strong><br>
+          Jako socjolożka, filozofka z natury oraz pasjonatka mykologii i ziołolecznictwa patrzę na dojrzałość wielowymiarowo. Zabieram Cię w las po wiedzę o ziołach, grzybach i prawach biologii, które pomagają mądrze wspierać ciało w okresie przemian.
+        </p>
+
+        <p>
+          <strong>4. Bo jemy prosto, swojsko i zdrowo</strong><br>
+          Wierzę, że troska o dojrzałe ciało zaczyna się przy stole. Gotuję dla Was osobiście, korzystając z naturalnych, sezonowych produktów od moich lokalnych przyjaciół. Bez przetworzonej żywności i pośpiechu – za to z szacunkiem do natury.
+        </p>
+
+        <p>
+          <strong>5. Bo tworzymy przestrzeń na przyjaźnie bez masek</strong><br>
+          Cykliczne wyjazdy dla kobiet po 50 w kameralnym gronie sprawiają, że bardzo szybko znika dystans. Rozmawiamy szczerze o życiu, biologii i wolności w dojrzałym wieku. Wiele uczestniczek wyjeżdża stąd nie tylko z wypoczętą głową, ale też z przyjaźniami na lata i wraca na kolejne edycje.
+        </p>
+
+        <p>
+          <strong>6. Bo działam poza wirtualnym hałasem</strong><br>
+          Wiele lat temu świadomie zrezygnowałam z mediów społecznościowych i telewizji. Nie tworzę oferty pod algorytmy – zapraszam Cię na kameralne wyjazdy dla kobiet po 50 w żywym świecie, w którym liczy się bezpośrednia rozmowa, uważność i obecność drugiego człowieka.
+        </p>
+
         <h3>Informacje praktyczne o wyjazdach</h3>
 
         <ul>
