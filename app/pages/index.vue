@@ -10,7 +10,7 @@
     <ReviewsSection />
     <!-- <BlogTeaser /> -->
     <QuoteSection2 />
-    <ImageCarousel />
+    <FiveReasons />
     <Footer />
   </div>
 </template>
