@@ -3,7 +3,7 @@
     <div class="reviews-sticky">
       <div class="reviews-header">
         <span class="label">OPINIE</span>
-        <h2>Historie i wrażenia osób, które z nami były.</h2>
+        <h2>Historie i wrażenia osób, które z nami były</h2>
       </div>
 
       <div class="reviews-content" :style="{ transform: `translateX(${offset}px)` }">
