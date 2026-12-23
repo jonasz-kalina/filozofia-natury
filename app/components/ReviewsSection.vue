@@ -101,7 +101,7 @@ onUnmounted(() => {
 <style scoped>
 .reviews-section {
   background: #1d382e;
-  height: 160vh;
+  height: 180vh;
   position: relative;
   z-index: 1;
 }
@@ -113,13 +113,13 @@ onUnmounted(() => {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  padding-top: 50px;
+  padding-top: 80px;
   overflow: hidden;
   z-index: 2;
 }
 
 .reviews-header {
-  padding: 0 50px 20px;
+  padding: 0 50px 40px;
   max-width: 820px;
   position: relative;
   z-index: 3;
@@ -133,9 +133,9 @@ onUnmounted(() => {
 }
 
 .reviews-header h2 {
-  font-size: 2.8rem;
+  font-size: 3.2rem;
   font-weight: 500;
-  margin: 6px 0 8px;
+  margin: 6px 0 12px;
   line-height: 1;
   color: #f0f5f2;
 }
@@ -144,8 +144,6 @@ onUnmounted(() => {
   display: flex;
   will-change: transform;
   padding-left: 50px;
-  flex: 1;
-  align-items: center;
 }
 
 .reviews-track {
@@ -154,12 +152,12 @@ onUnmounted(() => {
 }
 
 .review-card {
-  width: 380px;
-  height: 460px;
+  width: 420px;
+  height: 540px;
   background: #243530;
   border: 1px solid #3a4a42;
   border-radius: 22px;
-  padding: 28px 26px;
+  padding: 36px 32px;
   position: relative;
   flex-shrink: 0;
   display: flex;
@@ -192,9 +190,9 @@ onUnmounted(() => {
 
 .card-number {
   position: absolute;
-  top: 28px;
-  right: 16px;
-  font-size: 6.2rem;
+  top: 40px;
+  right: 20px;
+  font-size: 7.5rem;
   font-weight: 200;
   color: #c8d5cc;
   z-index: 2;
@@ -209,10 +207,10 @@ onUnmounted(() => {
 .card-meta {
   position: relative;
   z-index: 2;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   color: #7a9a8a;
   letter-spacing: 0.5px;
-  height: 18px;
+  height: 20px;
   margin-bottom: 0;
   transition: color 0.25s ease;
 }
@@ -225,14 +223,14 @@ onUnmounted(() => {
   position: relative;
   z-index: 2;
   margin-top: auto;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
   min-height: 0;
 }
 
 .review-card h3 {
-  font-size: 1.55rem;
+  font-size: 1.8rem;
   color: #e8f0ea;
-  margin: 0 0 10px;
+  margin: 0 0 12px;
   font-weight: 500;
   line-height: 1.15;
   max-height: 2.3em;
@@ -250,13 +248,13 @@ onUnmounted(() => {
 
 .excerpt {
   color: #8aab9a;
-  font-size: 0.9rem;
-  line-height: 1.5;
+  font-size: 0.95rem;
+  line-height: 1.55;
   margin: 0;
   overflow: hidden;
   display: -webkit-box;
-  -webkit-line-clamp: 4;
-  line-clamp: 4;
+  -webkit-line-clamp: 5;
+  line-clamp: 5;
   -webkit-box-orient: vertical;
   transition: color 0.25s ease;
 }
@@ -269,11 +267,11 @@ onUnmounted(() => {
   position: relative;
   z-index: 2;
   margin-top: 0;
-  padding-top: 12px;
+  padding-top: 16px;
   border-top: 1px solid #3a4a42;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 14px;
   transition: border-color 0.25s ease;
 }
 
@@ -284,12 +282,12 @@ onUnmounted(() => {
 .stars-wrap {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
 }
 
 .stars {
   color: #e85a2a;
-  font-size: 1.05rem;
+  font-size: 1.15rem;
   letter-spacing: 1px;
 }
 
@@ -315,7 +313,7 @@ onUnmounted(() => {
 }
 
 .rating-num {
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   color: #8aab9a;
   transition: color 0.25s ease;
 }
@@ -328,9 +326,9 @@ onUnmounted(() => {
   background: transparent;
   border: 1px solid #e85a2a;
   color: #e85a2a;
-  padding: 8px 14px;
+  padding: 10px 16px;
   border-radius: 20px;
-  font-size: 0.8rem;
+  font-size: 0.85rem;
   font-weight: 500;
   cursor: pointer;
   align-self: flex-end;
@@ -350,7 +348,7 @@ onUnmounted(() => {
   display: flex;
   align-items: center;
   gap: 16px;
-  padding: 20px 50px 20px;
+  padding: 40px 50px 0;
   max-width: 90%;
 }
 
@@ -373,6 +371,23 @@ onUnmounted(() => {
   transition: width 0.05s linear;
 }
 
+/* Full HD i mniejsze */
+@media (max-width: 1400px) {
+  .review-card {
+    width: 380px;
+    height: 480px;
+    padding: 30px 26px;
+  }
+  .card-number {
+    font-size: 6.5rem;
+    top: 32px;
+    right: 16px;
+  }
+  .reviews-header h2 {
+    font-size: 2.8rem;
+  }
+}
+
 @media (max-width: 900px) {
   .reviews-section { height: auto; }
   .reviews-sticky { 
@@ -383,7 +398,7 @@ onUnmounted(() => {
   .reviews-content { transform: none !important; padding-left: 20px; }
   .reviews-track { overflow-x: auto; width: 100%; padding-bottom: 20px; }
   .review-card { width: 300px; height: 440px; }
-  .reviews-header { padding: 0 20px 20px; max-width: 100%; }
-  .reviews-header h2 { font-size: 2rem; }
+  .reviews-header { padding: 0 20px 30px; max-width: 100%; }
+  .reviews-header h2 { font-size: 2.2rem; }
 }
 </style>
