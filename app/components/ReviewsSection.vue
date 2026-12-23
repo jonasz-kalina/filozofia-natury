@@ -3,7 +3,7 @@
     <div class="reviews-sticky">
       <div class="reviews-header">
         <span class="label">OPINIE</span>
-        <h2>Historie i wrażenia osób, które z nami były</h2>
+        <h2>Historie i wrażenia osób, które z nami były.</h2>
       </div>
 
       <div class="reviews-content" :style="{ transform: `translateX(${offset}px)` }">
@@ -101,7 +101,7 @@ onUnmounted(() => {
 <style scoped>
 .reviews-section {
   background: #1d382e;
-  height: 180vh;
+  height: 160vh;
   position: relative;
   z-index: 1;
 }
@@ -113,13 +113,13 @@ onUnmounted(() => {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  padding-top: 80px;
+  padding-top: 50px;
   overflow: hidden;
   z-index: 2;
 }
 
 .reviews-header {
-  padding: 0 50px 40px;
+  padding: 0 50px 20px;
   max-width: 820px;
   position: relative;
   z-index: 3;
@@ -133,22 +133,19 @@ onUnmounted(() => {
 }
 
 .reviews-header h2 {
-  font-size: 3.2rem;
+  font-size: 2.8rem;
   font-weight: 500;
-  margin: 6px 0 12px;
+  margin: 6px 0 8px;
   line-height: 1;
   color: #f0f5f2;
-}
-
-.reviews-header p {
-  color: #8aab9a;
-  margin-bottom: 24px;
 }
 
 .reviews-content {
   display: flex;
   will-change: transform;
   padding-left: 50px;
+  flex: 1;
+  align-items: center;
 }
 
 .reviews-track {
@@ -157,12 +154,12 @@ onUnmounted(() => {
 }
 
 .review-card {
-  width: 420px;
-  height: 540px;
+  width: 380px;
+  height: 460px;
   background: #243530;
   border: 1px solid #3a4a42;
   border-radius: 22px;
-  padding: 36px 32px;
+  padding: 28px 26px;
   position: relative;
   flex-shrink: 0;
   display: flex;
@@ -195,9 +192,9 @@ onUnmounted(() => {
 
 .card-number {
   position: absolute;
-  top: 40px;
-  right: 20px;
-  font-size: 7.5rem;
+  top: 28px;
+  right: 16px;
+  font-size: 6.2rem;
   font-weight: 200;
   color: #c8d5cc;
   z-index: 2;
@@ -212,10 +209,10 @@ onUnmounted(() => {
 .card-meta {
   position: relative;
   z-index: 2;
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   color: #7a9a8a;
   letter-spacing: 0.5px;
-  height: 20px;
+  height: 18px;
   margin-bottom: 0;
   transition: color 0.25s ease;
 }
@@ -228,14 +225,14 @@ onUnmounted(() => {
   position: relative;
   z-index: 2;
   margin-top: auto;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
   min-height: 0;
 }
 
 .review-card h3 {
-  font-size: 1.8rem;
+  font-size: 1.55rem;
   color: #e8f0ea;
-  margin: 0 0 12px;
+  margin: 0 0 10px;
   font-weight: 500;
   line-height: 1.15;
   max-height: 2.3em;
@@ -253,13 +250,13 @@ onUnmounted(() => {
 
 .excerpt {
   color: #8aab9a;
-  font-size: 0.95rem;
-  line-height: 1.55;
+  font-size: 0.9rem;
+  line-height: 1.5;
   margin: 0;
   overflow: hidden;
   display: -webkit-box;
-  -webkit-line-clamp: 5;
-  line-clamp: 5;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
   -webkit-box-orient: vertical;
   transition: color 0.25s ease;
 }
@@ -272,11 +269,11 @@ onUnmounted(() => {
   position: relative;
   z-index: 2;
   margin-top: 0;
-  padding-top: 16px;
+  padding-top: 12px;
   border-top: 1px solid #3a4a42;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 10px;
   transition: border-color 0.25s ease;
 }
 
@@ -287,12 +284,12 @@ onUnmounted(() => {
 .stars-wrap {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 
 .stars {
   color: #e85a2a;
-  font-size: 1.15rem;
+  font-size: 1.05rem;
   letter-spacing: 1px;
 }
 
@@ -318,7 +315,7 @@ onUnmounted(() => {
 }
 
 .rating-num {
-  font-size: 0.8rem;
+  font-size: 0.75rem;
   color: #8aab9a;
   transition: color 0.25s ease;
 }
@@ -331,9 +328,9 @@ onUnmounted(() => {
   background: transparent;
   border: 1px solid #e85a2a;
   color: #e85a2a;
-  padding: 10px 16px;
+  padding: 8px 14px;
   border-radius: 20px;
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   font-weight: 500;
   cursor: pointer;
   align-self: flex-end;
@@ -353,7 +350,7 @@ onUnmounted(() => {
   display: flex;
   align-items: center;
   gap: 16px;
-  padding: 40px 50px 0;
+  padding: 20px 50px 20px;
   max-width: 90%;
 }
 
@@ -382,16 +379,11 @@ onUnmounted(() => {
     position: relative; 
     height: auto; 
     padding: 40px 0; 
-    padding-top: 40px;
   }
   .reviews-content { transform: none !important; padding-left: 20px; }
   .reviews-track { overflow-x: auto; width: 100%; padding-bottom: 20px; }
-  .review-card { width: 300px; height: 480px; }
-  .reviews-header { padding: 0 20px 30px; max-width: 100%; }
-  .reviews-header h2 { font-size: 2.2rem; white-space: normal; }
-  .excerpt { 
-    -webkit-line-clamp: 4;
-    line-clamp: 4;
-  }
+  .review-card { width: 300px; height: 440px; }
+  .reviews-header { padding: 0 20px 20px; max-width: 100%; }
+  .reviews-header h2 { font-size: 2rem; }
 }
 </style>
