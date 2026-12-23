@@ -3,7 +3,7 @@
     <div class="reviews-sticky">
       <div class="reviews-header">
         <span class="label">OPINIE</span>
-        <h2>Historie i wrażenia osób, które z nami były?</h2>
+        <h2>Historie i wrażenia osób, które z nami były</h2>
       </div>
 
       <div class="reviews-content" :style="{ transform: `translateX(${offset}px)` }">
@@ -77,7 +77,10 @@ function goToReview(slug) {
 function onScroll() {
   if (!section.value) return
   const rect = section.value.getBoundingClientRect()
-  const scrollRange = section.value.offsetHeight - window.innerHeight
+  const sticky = section.value.querySelector('.reviews-sticky')
+  const stickyHeight = sticky ? sticky.offsetHeight : window.innerHeight
+  const scrollRange = section.value.offsetHeight - stickyHeight
+
   if (rect.top <= 0 && Math.abs(rect.top) < scrollRange) {
     const progress = Math.abs(rect.top) / scrollRange
     const trackWidth = reviews.length * (cardWidth + gap)
@@ -348,7 +351,7 @@ onUnmounted(() => {
   display: flex;
   align-items: center;
   gap: 16px;
-  padding: 40px 50px 0;
+  padding: 40px 50px 20px;
   max-width: 90%;
 }
 
@@ -371,9 +374,13 @@ onUnmounted(() => {
   transition: width 0.05s linear;
 }
 
-/* Tylko na niskich ekranach (Full HD laptopy) */
-@media (max-height: 950px) {
+/* Full HD i niższe – kontener wyższy, karty bez zmian */
+@media (max-height: 1000px) {
+  .reviews-section {
+    height: 200vh;
+  }
   .reviews-sticky {
+    height: 115vh;
     padding-top: 40px;
   }
   .reviews-header {
@@ -383,7 +390,7 @@ onUnmounted(() => {
     font-size: 2.6rem;
   }
   .progress-bar {
-    padding: 20px 50px 10px;
+    padding: 20px 50px 16px;
   }
 }
 
