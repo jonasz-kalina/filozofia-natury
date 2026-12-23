@@ -104,7 +104,7 @@ onUnmounted(() => {
 <style scoped>
 .reviews-section {
   background: #1d382e;
-  height: 180vh;
+  height: 165vh;
   position: relative;
   z-index: 1;
 }
@@ -112,11 +112,11 @@ onUnmounted(() => {
 .reviews-sticky {
   position: sticky;
   top: 0;
-  height: 100vh;
+  height: 85vh;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  padding-top: 80px;
+  padding-top: 60px;
   overflow: hidden;
   z-index: 2;
 }
@@ -351,7 +351,7 @@ onUnmounted(() => {
   display: flex;
   align-items: center;
   gap: 16px;
-  padding: 40px 50px 20px;
+  padding: 24px 50px 16px;
   max-width: 90%;
 }
 
@@ -377,11 +377,11 @@ onUnmounted(() => {
 /* Full HD i niższe – kontener wyższy, karty bez zmian */
 @media (max-height: 1000px) {
   .reviews-section {
-    height: 220vh;
+    height: 200vh;
   }
   .reviews-sticky {
-    height: 135vh;
-    padding-top: 24px;
+    height: 125vh;
+    padding-top: 20px;
   }
   .reviews-header {
     padding-bottom: 12px;
@@ -390,7 +390,7 @@ onUnmounted(() => {
     font-size: 2.4rem;
   }
   .progress-bar {
-    padding: 12px 50px 16px;
+    padding: 12px 50px 12px;
   }
 }
 
