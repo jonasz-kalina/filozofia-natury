@@ -2,7 +2,7 @@
   <section id="reviews" class="reviews-section" ref="section">
     <div class="reviews-sticky">
       <div class="reviews-header">
-        <span class="label">OPINIE</span>
+        <span class="label">OPINIE:</span>
         <h2>Historie i wrażenia osób, które z nami były</h2>
       </div>
 
