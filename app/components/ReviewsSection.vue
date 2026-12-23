@@ -102,8 +102,9 @@ onUnmounted(() => {
 <style scoped>
 .reviews-section {
   background: #1d382e;
-  height: 220vh;
+  height: 180vh;
   position: relative;
+  z-index: 1;
 }
 
 .reviews-sticky {
@@ -112,13 +113,17 @@ onUnmounted(() => {
   height: 100vh;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
+  padding-top: 80px;
   overflow: hidden;
+  z-index: 2;
 }
 
 .reviews-header {
   padding: 0 50px 40px;
   max-width: 500px;
+  position: relative;
+  z-index: 3;
 }
 
 .label {
@@ -379,7 +384,12 @@ onUnmounted(() => {
 
 @media (max-width: 900px) {
   .reviews-section { height: auto; }
-  .reviews-sticky { position: relative; height: auto; padding: 40px 0; }
+  .reviews-sticky { 
+    position: relative; 
+    height: auto; 
+    padding: 40px 0; 
+    padding-top: 40px;
+  }
   .reviews-content { transform: none !important; padding-left: 20px; }
   .reviews-track { overflow-x: auto; width: 100%; padding-bottom: 20px; }
   .review-card { width: 300px; height: 480px; }
