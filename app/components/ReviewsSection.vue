@@ -4,7 +4,7 @@
       <div class="reviews-header">
         <span class="label">OPINIE</span>
         <h2>Co mówią <span>o nas</span></h2>
-        <p>Historie i wrażenia osób, które z nami były.</p>
+        <p>Historie i wrażenia osób, które z nami były...</p>
       </div>
 
       <div class="reviews-content" :style="{ transform: `translateX(${offset}px)` }">
