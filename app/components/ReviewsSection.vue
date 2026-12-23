@@ -447,5 +447,6 @@ onUnmounted(() => {
   .reviews-header { padding: 0 20px 30px; max-width: 100%; }
   .reviews-header h2 { font-size: 2.2rem; }
   .section-quote { display: none; }
+  .progress-bar { display: none; }
 }
 </style>
