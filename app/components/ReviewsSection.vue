@@ -3,7 +3,7 @@
     <div class="reviews-sticky">
       <div class="reviews-header">
         <span class="label">OPINIE</span>
-        <h2>Historie i wrażenia osób, które z nami były</h2>
+        <h2>Historie i wrażenia osób, które z nami były..</h2>
       </div>
 
       <div class="reviews-content" :style="{ transform: `translateX(${offset}px)` }">
@@ -385,6 +385,47 @@ onUnmounted(() => {
   }
   .reviews-header h2 {
     font-size: 2.8rem;
+  }
+}
+
+/* Full HD laptopy (wysokość ekranu) */
+@media (max-height: 1000px) {
+  .reviews-sticky {
+    padding-top: 30px;
+  }
+
+  .reviews-header {
+    padding-bottom: 16px;
+  }
+
+  .reviews-header h2 {
+    font-size: 2.4rem;
+  }
+
+  .review-card {
+    width: 360px;
+    height: 420px;
+    padding: 24px 22px;
+  }
+
+  .card-number {
+    font-size: 5.5rem;
+    top: 20px;
+    right: 14px;
+  }
+
+  .review-card h3 {
+    font-size: 1.4rem;
+  }
+
+  .excerpt {
+    font-size: 0.85rem;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+  }
+
+  .progress-bar {
+    padding: 16px 50px 16px;
   }
 }
 
